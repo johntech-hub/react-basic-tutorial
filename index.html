@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Course</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+    <p class="js-paragraph"></p>
+
+    <div class="all-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+      // button rendering
+      const button = <button>Click JOHN Button </button>;
+      const container = document.querySelector(".js-container");
+      ReactDOM.createRoot(container).render(button);
+
+      // paragraph rendering
+      const paragraph = <p>JOHNTECH IS A SOFTWARE COMPANY</p>;
+      const paragraphCountainer = document.querySelector(".js-paragraph");
+      ReactDOM.createRoot(paragraphCountainer).render(paragraph);
+
+      const divElement = (
+        <div>
+          <span
+            style={{ color: "purple", fontSize: "24px", textAlign: "center" }}
+          >
+            JOHNTECH
+          </span>
+          <form
+            style={{
+              backgroundColor: "pink",
+              padding: "10px",
+              borderRadius: "5px",
+              lineHeight: "2.5",
+              width: "300px",
+              margin: "20px auto",
+            }}
+          >
+            <label htmlFor="name">Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              style={{
+                width: "80%",
+                padding: "5px",
+                border: "1px solid #ccc",
+                borderRadius: "5  px",
+              }}
+            />
+            <br />
+            <label htmlFor="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              style={{
+                width: "80%",
+                padding: "5px",
+                border: "none",
+                borderRadius: "5px",
+              }}
+            />
+            <br />
+            <button
+              type="submit"
+              style={{
+                backgroundColor: "purple",
+                color: "white",
+                border: "none",
+                borderRadius: "5px",
+                padding: "10px 20px",
+                cursor: "pointer",
+              }}
+            >
+              Submit
+            </button>
+            {2 + ((2 * 2) / 4) * 1000000 + 1000000}
+          </form>
+        </div>
+      );
+
+      const allCountainer = document.querySelector(".all-container");
+      ReactDOM.createRoot(allCountainer).render(divElement);
+    </script>
+  </body>
+</html>
