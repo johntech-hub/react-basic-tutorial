@@ -24,4 +24,4 @@ Since this project uses in-browser Babel transpilation instead of Node.js/Vite, 
    Simply double-click any `.html` file to open it in your browser, or use the **Live Server** extension in VS Code.
 
 ## 🙏 Credits
-Built while learning from **SuperSimpleDev** ([YouTube Channel](https://www.youtube.com/@johntech_hub)).
+Built while learning from **JOHNTECH HUB** ([YouTube Channel](https://www.youtube.com/@johntech_hub)).
